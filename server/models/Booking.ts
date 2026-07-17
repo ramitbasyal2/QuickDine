@@ -2,7 +2,7 @@ import { Document, model, Schema, Types } from "mongoose";
 import crypto from 'crypto'
  
  export interface IBooking extends Document{
-    user: Types.ObjectId;
+    user: Types.ObjectId | string;
     restaurant: Types.ObjectId;
     date: Date;
     time: string;
